@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sakshem Neupane Portfolio</title>
+  </head>
+  <body>
+    <header id="top">
+      <h1>Sakshem Neupane</h1>
+      <p>Computer engineer</p>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#interests">interests</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>about</h2>
+        <img src="imagee.jpg" alt="My Profile Photo" width="160" />
+
+        <p>
+          I am a third-year computer engineering student. I enjoy solving
+          problems with code and I am learning web development this semester.
+        </p>
+
+        <a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Level</th>
+              <th>Institution</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Bachelor (running)</td>
+              <td>Engineering College</td>
+              <td>2023 - present</td>
+            </tr>
+            <tr>
+              <td>+2 Science</td>
+              <td>Higher Secondary School</td>
+              <td>2021 - 2023</td>
+            </tr>
+            <tr>
+              <td>SEE</td>
+              <td>Secondary School</td>
+              <td>2021</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="interests">
+        <h2>Interests and Goals</h2>
+
+        <h3>My hobbies</h3>
+        <ul>
+          <li>Playing football</li>
+          <li>Listening to music</li>
+          <li>Reading tech blogs</li>
+          <li>Photography</li>
+        </ul>
+
+        <h3>My goals this semester</h3>
+        <ol>
+          <li>Build my own portfolio website</li>
+          <li>Learn JavaScript properly</li>
+          <li>Finish the web project on time</li>
+        </ol>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form action="#" method="post">
+          <p>
+            <label for="fullname">Full name:</label>
+            <input type="text" id="fullname" name="fullname" required />
+          </p>
+
+          <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+          </p>
+
+          <p>
+            <label for="phone">Phone (10 digits):</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              pattern="[0-9]{10}"
+              maxlength="10"
+              required
+            />
+          </p>
+
+          <fieldset>
+            <legend>Gender</legend>
+            <input type="radio" id="male" name="gender" value="male" />
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" />
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other" />
+            <label for="other">Other</label>
+          </fieldset>
+
+          <p>
+            <label for="program">Program:</label>
+            <select id="program" name="program" required>
+              <option value="">-- Select --</option>
+              <option value="bct">BCT</option>
+              <option value="bei">BEI</option>
+              <option value="bce">BCE</option>
+            </select>
+          </p>
+
+          <fieldset>
+            <legend>Interests</legend>
+            <input type="checkbox" id="web" name="interests" value="web" />
+            <label for="web">Web development</label>
+            <input type="checkbox" id="ai" name="interests" value="ai" />
+            <label for="ai">AI</label>
+            <input
+              type="checkbox"
+              id="networks"
+              name="interests"
+              value="networks"
+            />
+            <label for="networks">Networks</label>
+          </fieldset>
+
+          <p>
+            <label for="message">Message:</label><br />
+            <textarea id="message" name="message" rows="4" cols="40"></textarea>
+          </p>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Sakshem Neupane | <a href="#top">Back to top</a></p>
+    </footer>
+  </body>
+</html>
